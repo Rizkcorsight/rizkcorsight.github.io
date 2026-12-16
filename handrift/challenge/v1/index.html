@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Handrift · Handwriting challenge</title>
+<style>
+body{margin:0;background:#faf6ec;color:#30243a;font:1.1rem/1.55 system-ui;display:grid;min-height:100svh;place-items:center}
+main{max-width:26rem;padding:2rem}img{border-radius:20%}h1{font:normal 2.4rem/1.1 Georgia,serif;margin:.6em 0}
+a{color:#62358a}#open{display:block;text-align:center;padding:.8rem;background:#533074;color:white;text-decoration:none;border-radius:.8rem;margin:1.4rem 0}
+#open[hidden]{display:none}footer{margin-top:2rem;font-size:.9rem}
+</style>
+<main>
+<img src="/assets/icons/handrift.webp" width="76" height="76" alt="Handrift">
+<h1>Can you read this handwriting?</h1>
+<p id="hint">Open the original challenge link again. Make sure you copied the entire address.</p>
+<a id="open" hidden>Open challenge in Handrift</a>
+<p>Need Handrift? Install it, then return to this page to open your challenge.</p>
+<a href="https://play.google.com/store/apps/details?id=com.rizkcorsight.handrift">Google Play</a> ·
+<a href="https://apps.apple.com/app/id6787851462">App Store</a>
+<footer><a href="/#handrift">Rizk Corsight, LLC</a></footer>
+</main>
+<script>
+const atom = new URLSearchParams(location.search).get('atom');
+if (atom && atom.trim() && atom.length <= 256 && !/[\/\x00-\x1f]/.test(atom) && atom !== '.' && atom !== '..') {
+  const link = document.getElementById('open');
+  link.href = 'handrift://challenge/v1/' + encodeURIComponent(atom);
+  link.hidden = false;
+  document.getElementById('hint').textContent = 'Someone shared a reading challenge with you. Try it in Handrift.';
+}
+</script>
+</html>

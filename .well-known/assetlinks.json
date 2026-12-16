@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rizkcorsight.handrift",
+      "sha256_cert_fingerprints": [
+        "42:2A:99:A2:5B:CB:2B:BE:E2:90:4F:54:47:44:63:ED:10:20:68:C1:12:F7:A8:81:3C:CB:15:A6:AA:90:06:C8"
+      ]
+    }
+  }
+]
