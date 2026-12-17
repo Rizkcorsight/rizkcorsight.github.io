@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RC annafun</title>
+<style>
+  :root {
+    --ground: #f4efe4; --panel: #fbf8f1; --rule: #ddd2bd;
+    --ink: #241f18; --ink-secondary: #5d5344; --accent: #7a5230;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #17140f; --panel: #201c15; --rule: #3b342a;
+      --ink: #ece5d8; --ink-secondary: #a99c88; --accent: #d3a877;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 3rem 1.25rem 5rem;
+    background: var(--ground); color: var(--ink);
+    font: 17px/1.65 ui-serif, Georgia, "Iowan Old Style", "Times New Roman", serif;
+  }
+  main { max-width: 36rem; margin: 0 auto; }
+  h1 { font-size: 2rem; margin: 0 0 .5rem; }
+  .tagline { color: var(--ink-secondary); margin: 0 0 2.5rem; }
+  .card {
+    display: block; background: var(--panel); border: 1px solid var(--rule);
+    border-left: 4px solid var(--accent); padding: 1rem 1.15rem;
+    margin-bottom: .9rem; text-decoration: none; color: var(--ink);
+  }
+  .card strong { display: block; color: var(--accent); }
+  .card span { color: var(--ink-secondary); font-size: .95rem; }
+  footer {
+    margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule);
+    color: var(--ink-secondary); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>RC annafun</h1>
+  <p class="tagline">One practical paper mission at a time. Offline, on your own desk.</p>
+
+  <a class="card" href="./privacy.html">
+    <strong>Privacy Policy</strong>
+    <span>What the app keeps on your device, and the four things that can leave it.</span>
+  </a>
+
+  <a class="card" href="./support.html">
+    <strong>Support</strong>
+    <span>How to get help, and answers to the questions that come up most.</span>
+  </a>
+
+  <footer>
+    <p>RC annafun is a trademark of Rizk Corsight, LLC. &copy; 2026 Rizk Corsight, LLC</p>
+  </footer>
+</main>
+</body>
+</html>
