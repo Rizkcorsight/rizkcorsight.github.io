@@ -1,39 +1,43 @@
-# Rizk Corsight, LLC
+# Rizk Corsight support and privacy
 
-Rizk Corsight, LLC is an independent studio building helpful, private apps for iPhone, iPad, Mac, and Android: games, collectors' catalogs, and everyday tools that work offline with no tracking.
+rizkcorsight@rizkcorsight.com
 
-## Localized site
-
-The website is available in 24 language routes with canonical and hreflang alternates: English, Spanish, French, German, Italian, Japanese, Portuguese, Simplified Chinese, Traditional Chinese, Dutch, Korean, Arabic, Russian, Czech, Danish, Finnish, Hebrew, Hindi, Indonesian, Norwegian Bokmal, Polish, Swedish, Turkish, and Vietnamese.
-
-## Apps
-
-- Inquest — One case. One day. Solve it. A daily fair-play detective game: one mystery opens worldwide at midnight. Examine evidence, interview suspects, file your verdict, and share results spoiler-free. [App Store: https://apps.apple.com/us/app/inquest-daily-detective-game/id6773411439 | Google Play: https://play.google.com/store/apps/details?id=com.inquest.app]
-- Rinmath — Daily arithmetic logic puzzle. Rotate three concentric rings so every spoke adds up to the day's target. A calm, daily number puzzle for quick minds. [App Store: https://apps.apple.com/us/app/rinmath-math-number-puzzle/id6767552348 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.rinmath]
-- Sweet Showdown — Ad-free kids baking game. A cozy donut-decorating game for ages 4-6: add frosting, sprinkles, and candy, then show your creation to three funny judges. No ads, no tracking. [App Store: https://apps.apple.com/us/app/sweet-showdown-match-puzzle/id6765767638 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.sweetshowdown]
-- Swaydar — Name the keystone lever. A daily persuasion-deduction puzzle: read one real-world pitch, spot the influence levers, and name the keystone that makes the whole thing collapse. [App Store: https://apps.apple.com/us/app/swaydar-daily-influence-game/id6773167080 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.swaydar]
-- Washi Stash — Never buy a duplicate roll. An offline, private catalog for washi tape collectors. Track every roll's color, pattern, width, and shop, and get warned in Shopping Mode when you already own a similar one. [App Store: https://apps.apple.com/us/app/washi-stash-tape-tracker/id6768124802 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.washistash]
-- Postcard Archive — Private catalog for postcard collectors. Record each card's front and back, place, era, condition, stamps, and postmarks. Search, stats, and a timeline, all on device. [App Store: https://apps.apple.com/us/app/postcard-archive/id6768242841 | Google Play: https://play.google.com/store/apps/details?id=com.postcardarchive.app]
-- Plush Bean Tracker — Private, offline plush collection tracker. Add plush as Owned, Wanted, or Trading, with photos, cuddle ratings, and purchase logs. Watch your completion grow, stored privately on device. [App Store: https://apps.apple.com/us/app/plush-bean-tracker/id6772290675 | Google Play: https://play.google.com/store/apps/details?id=com.plushbeantracker.app]
-- Plumes — Bird feather ID & field guide. A calibrated, offline feather atlas built on the USFWS Feather Atlas. Identify a found feather, compare it at centimeter scale, and learn the legal context. [App Store: https://apps.apple.com/us/app/plumes-feather-atlas/id6777971290 | Google Play: https://play.google.com/store/apps/details?id=com.plumes.app]
-- Brinepost — Sourdough, kombucha, kimchi & yogurt. A private, offline ferment tracker with day clocks, feeding reminders, a photo log, and a built-in guide for your starters, brews, and batches. [App Store: https://apps.apple.com/us/app/brinepost-sourdough-ferment/id6779179300 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.brinepost]
-- ManualNest — Warranty alerts before they expire. Get reminded 60, 30, 7, and 1 day before a warranty lapses, so you book the repair while it's still covered. Manuals, receipts, and a one-tap Service Packet, offline. [App Store: https://apps.apple.com/us/app/manualnest-home-manual-vault/id6768148223 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.manualnest]
-- Markline — Find & log NGS survey marks. 795,000+ NGS survey marks bundled fully offline. Map them, read the full datasheet, and log every recovery, no account, no signal needed in the field. [App Store: https://apps.apple.com/us/app/markline-benchmark-hunting/id6775235601 | Google Play: https://play.google.com/store/apps/details?id=com.markline.app]
-- PuzAI — Jigsaw sorting helper. A private, on-device helper for real jigsaw puzzles. Sort your pile into color buckets, pull out edges and corners, and get honest area hints. [App Store: https://apps.apple.com/us/app/puzai/id6778537289 | Google Play: https://play.google.com/store/apps/details?id=ai.puz.puzai]
-- PartyPilot — Turn party notes into a host plan. A planning workspace that turns rough notes into a structured host plan: guest counts, quantities, shopping groups, budget, timeline, and invite copy. [App Store: https://apps.apple.com/us/app/partypilot/id6779333856 | Google Play: https://play.google.com/store/apps/details?id=com.partypilot.android]
-- Nine Steep — Gongfu tea timer & journal. A multi-infusion gongfu brewing companion: nine grounded presets, an auto-advancing steep timer, and per-infusion tasting notes for serious loose-leaf drinkers. [App Store: https://apps.apple.com/us/app/nine-steep-tea-brew-timer/id6768259757 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.ninesteeps]
-- Elements Lab — Chemistry study, beautifully illustrated. All 118 elements with original illustrations and sourced data, paired with an FSRS spaced-repetition system that schedules each card for the moment you're about to forget it. [App Store: https://apps.apple.com/us/app/periodic-table-elements-lab/id6780071541 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.elements]
-- Cue — Study with your ears. A hands-free, on-device flashcard app. Turn notes into audio cards and get quizzed out loud through your earbuds while your hands and eyes are busy. [App Store: https://apps.apple.com/us/app/cue-hands-free-flashcards/id6778409860 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.cue]
-- Chemorgic — A calm guide to a cleaner home. A private, room-by-room companion offering practical, budget-aware swaps with honest evidence levels. Fully offline, no accounts, no tracking. [App Store: https://apps.apple.com/us/app/chemorgic-organic-approach/id6780579008 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.chemorgic]
-- Cari Art Design — Caricatures drawn just for you. Snap a selfie and watch a friendly character artist draw your caricature live, sketch to color, processed privately on device, with no uploads. [App Store: https://apps.apple.com/us/app/cari-art-design-caricature/id6782975621 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.cariartdesign]
-- Bearing — Know your sky, tides & seasons. Tides, sky, weather, birds & blooms for your region — one calm page, on-device. [App Store: https://apps.apple.com/us/app/bearing-field-almanac/id6777971421 | Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.bearing]
-- Tidal Pool — Plan the low tide. Meet life. Low-tide windows for 33 US & Canada coasts, plus 73 species cards. No tracking. [App Store: https://apps.apple.com/us/app/tidal-pool-tidepool-timing/id6777971429 | Google Play: https://play.google.com/store/apps/details?id=com.tidalpool.app]
-
-- Handrift — Read old records & wills. Train your eye to read historic handwriting with guided letterforms, real manuscript practice, and private on-device study tools. [App Store: https://apps.apple.com/us/app/handrift-old-handwriting/id6787851462]
-- Foldcast — Daily paper-folding puzzle. Fold a sheet along the clues, predict the punched pattern, and sharpen spatial reasoning in a calm daily puzzle. [App Store: https://apps.apple.com/us/app/foldcast-paper-folding-game/id6787431868] [Google Play: https://play.google.com/store/apps/details?id=com.rizkcorsight.foldcast]
-
-- Fish Discover — Coming soon on Apple and Android. Private, offline fish identification from a photo, with clear field marks that help people learn why a species matches. [Preview: https://www.rizkcorsight.com/#fishdiscover]
-
-## Stores
-- App Store: https://apps.apple.com/us/developer/rizk-corsight-llc/id1896065289
-- Google Play: https://play.google.com/store/apps/developer?id=Rizk+Corsight%2C+LLC
+- [AIRONY Find](https://rizkcorsight.github.io/#airony) — [Privacy policy](https://rizkcorsight.github.io/airony/privacy/)
+- [Bearing: Field Almanac](https://rizkcorsight.github.io/#bearing) — [Privacy policy](https://rizkcorsight.github.io/bearing-policy/privacy.html)
+- [Brinepost: Sourdough & Ferment](https://rizkcorsight.github.io/#brinepost) — [Privacy policy](https://rizkcorsight.github.io/brinepost-policy/)
+- [Butterfly Discover](https://rizkcorsight.github.io/#butterflydiscover) — [Privacy policy](https://rizkcorsight.github.io/butterflydiscover-policy/privacy.html)
+- [Cari Art Design: Caricature](https://rizkcorsight.github.io/#cari) — [Privacy policy](https://rizkcorsight.github.io/cariartdesign-policy/)
+- [Chemorgic: Organic Approach](https://rizkcorsight.github.io/#chemorgic) — [Privacy policy](https://rizkcorsight.github.io/chemorgic/privacy.html)
+- [Cue: Hands-Free Flashcards](https://rizkcorsight.github.io/#cue) — [Privacy policy](https://rizkcorsight.github.io/cue-policy/)
+- [Deduction Isles: Map Puzzle](https://rizkcorsight.github.io/#deductionisles) — [Privacy policy](https://rizkcorsight.github.io/deductionisles-policy/privacy.html)
+- [DishAI Clean](https://rizkcorsight.github.io/#dishaiclean) — [Privacy policy](https://rizkcorsight.github.io/dishaiclean-policy/privacy.html)
+- [Fish Discover: Snap it](https://rizkcorsight.github.io/#fishdiscover) — [Privacy policy](https://rizkcorsight.github.io/fishdiscover-policy/privacy.html)
+- [Foldcast: Paper Folding Game](https://rizkcorsight.github.io/#foldcast) — [Privacy policy](https://rizkcorsight.github.io/foldcast/privacy/)
+- [Handrift: Old Handwriting](https://rizkcorsight.github.io/#handrift) — [Privacy policy](https://rizkcorsight.github.io/handrift-policy/privacy/)
+- [Inquest — Daily Detective Game](https://rizkcorsight.github.io/#inquest) — [Privacy policy](https://rizkcorsight.github.io/inquest-app-pages/privacy.html)
+- [Inquest: Destinations](https://rizkcorsight.github.io/#inquestdestinations) — [Privacy policy](https://rizkcorsight.github.io/inquestdestinations-policy/privacy.html)
+- [Inquest: Pursuit](https://rizkcorsight.github.io/#inquestpursuit) — [Privacy policy](https://rizkcorsight.github.io/inquestpursuit-policy/)
+- [Insect Discover](https://rizkcorsight.github.io/#insectdiscover) — [Privacy policy](https://rizkcorsight.github.io/insectdiscover-policy/privacy.html)
+- [ManualNest Home Manual Vault](https://rizkcorsight.github.io/#manualnest) — [Privacy policy](https://rizkcorsight.github.io/manualnest-policy/)
+- [Markline: Benchmark Hunting](https://rizkcorsight.github.io/#markline) — [Privacy policy](https://rizkcorsight.github.io/markline-policy/privacy.html)
+- [Nine Steeps: Gongfu Tea Timer](https://rizkcorsight.github.io/#ninesteeps) — [Privacy policy](https://rizkcorsight.github.io/ninesteeps-policy/)
+- [PartyPilot](https://rizkcorsight.github.io/#partypilot) — [Privacy policy](https://rizkcorsight.github.io/partypilot/privacy/)
+- [Periodic Table: Elements Lab](https://rizkcorsight.github.io/#elements) — [Privacy policy](https://rizkcorsight.github.io/elements-policy/)
+- [Plant Discover: Identifier](https://rizkcorsight.github.io/#plantdiscover) — [Privacy policy](https://rizkcorsight.github.io/plantdiscover-policy/privacy.html)
+- [Plumes: Feather Atlas](https://rizkcorsight.github.io/#plumes) — [Privacy policy](https://rizkcorsight.github.io/plumes-policy/privacy.html)
+- [Plush Bean Tracker](https://rizkcorsight.github.io/#plushbeantracker) — [Privacy policy](https://rizkcorsight.github.io/plushbeantracker-policy/)
+- [Postcard Archive](https://rizkcorsight.github.io/#postcardarchive) — [Privacy policy](https://rizkcorsight.github.io/postcard-archive-policy/)
+- [PuzAI](https://rizkcorsight.github.io/#puzai) — [Privacy policy](https://rizkcorsight.github.io/puzai-policy/)
+- [RC Afterglance](https://rizkcorsight.github.io/#afterglance) — [Privacy policy](https://rizkcorsight.github.io/afterglance/privacy.html)
+- [RC annafun: Analog Joy](https://rizkcorsight.github.io/#annafun) — [Privacy policy](https://rizkcorsight.github.io/annafun/privacy.html)
+- [RC Flash Card: Study Helper](https://rizkcorsight.github.io/#rcflashcard) — [Privacy policy](https://rizkcorsight.github.io/rcflashcard/privacy.html)
+- [RC Pocketline](https://rizkcorsight.github.io/#pocketline) — [Privacy policy](https://rizkcorsight.github.io/pocketline/privacy.html)
+- [RC Roomkeep](https://rizkcorsight.github.io/#roomkeep) — [Privacy policy](https://rizkcorsight.github.io/roomkeep-policy/privacy.html)
+- [RC Scoring](https://rizkcorsight.github.io/#rcscoring) — [Privacy policy](https://rizkcorsight.github.io/rcscoring/privacy.html)
+- [Rinmath Math Number Puzzle](https://rizkcorsight.github.io/#rinmath) — [Privacy policy](https://rizkcorsight.github.io/rinmath-policy/)
+- [Shuny Shade: Sun Planner](https://rizkcorsight.github.io/#shunyshade) — [Privacy policy](https://rizkcorsight.github.io/shunyshade/privacy.html)
+- [Spoflowchart: Voice to Chart](https://rizkcorsight.github.io/#spoflowchart) — [Privacy policy](https://rizkcorsight.github.io/spoflowchart/privacy.html)
+- [Swaydar: Daily Influence Game](https://rizkcorsight.github.io/#swaydar) — [Privacy policy](https://rizkcorsight.github.io/swaydar/privacy/)
+- [Sweet Showdown](https://rizkcorsight.github.io/#sweetshowdown) — [Privacy policy](https://rizkcorsight.github.io/sweetshowdown-policy/)
+- [Tidal Pool: Tidepool Timing](https://rizkcorsight.github.io/#tidalpool) — [Privacy policy](https://rizkcorsight.github.io/tidalpool-policy/privacy.html)
+- [Washi Stash Tape Tracker](https://rizkcorsight.github.io/#washistash) — [Privacy policy](https://rizkcorsight.github.io/washistash-policy/)

@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://www.rizkcorsight.com/sitemap.xml
+Sitemap: https://rizkcorsight.github.io/sitemap.xml
