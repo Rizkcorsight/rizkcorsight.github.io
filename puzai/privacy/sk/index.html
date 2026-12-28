@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="sk" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PuzAI · Zásady ochrany súkromia</title><link rel="canonical" href="https://rizkcorsight.github.io/puzai/privacy/sk/"><link rel="alternate" hreflang="en" href="https://rizkcorsight.github.io/puzai-policy/"><style>body{margin:0 auto;padding:2rem min(5vw,3rem) 5rem;max-width:46rem;font:1.08rem/1.7 system-ui,sans-serif;color:#142b43;overflow-wrap:anywhere}a{color:#065997;text-underline-offset:4px}h1,h2,h3{line-height:1.35}h1{font-size:2rem}h2{font-size:1.4rem;margin-top:2rem}aside{background:#edf7f5;border-inline-start:4px solid #067868;padding:1rem}header,footer{padding:1rem 0}summary{color:#065997;cursor:pointer}details{border-top:1px solid #c9d5e0;margin-top:2rem;padding-top:1rem}bdi{font-weight:600}li{margin:.45em 0}</style></head>
+<body><header><a href="/sk/#puzai">Rizk Corsight · Podpora</a></header>
+<main data-source-sha256="2ff3934693386ae299cf2aad5973cbbf2d7a7ebae27f7a47d553c3d3b4c55565"><h1><bdi>PuzAI</bdi> · Zásady ochrany súkromia</h1>
+<aside>Toto je automatický preklad. Presné znenie nájdete v pôvodných zásadách ochrany osobných údajov v angličtine. <a lang="en" href="https://rizkcorsight.github.io/puzai-policy/">English original ↗</a></aside>
+<article>
+<p>PuzAI je súkromný pomocník na triedenie skladačiek na zariadení. Pomáha organizovať fyzické časti do užitočných skupín a navrhuje pravdepodobné krabicové oblasti; nevyrieši hádanku ani neidentifikuje presné umiestnenie.</p>
+<p>Posledná aktualizácia: 2026-07-21 · Rizk Corsight · rizkcorsight@rizkcorsight.com</p>
+<h2>Zarovnanie záznamu v obchode</h2>
+<p>Skontrolované 30. júna 2026. Táto stránka bola porovnaná s verejnými zoznamami App Store a Google Play. Tam, kde bol viditeľný štítok ochrany osobných údajov alebo bezpečnosti údajov v obchode, uviedol, že vývojár nezhromažďuje údaje o používateľoch.</p>
+<p>Presné správanie aplikácie: Logické fotografie, projektové dáta, priebeh triedenia a rozpoznávanie na zariadení zostávajú v zariadení. 3-dňová skúšobná verzia s plným prístupom sa začína lokálne a nekontaktuje obchod. Apple App Store alebo Google Play je kontaktovaný iba vtedy, ak sa rozhodnete kúpiť, obnoviť alebo zobraziť cenu za jednorazové odomknutie. Nepoužívajú sa žiadne vzdialené dedukcie, účty, reklamy, analytika, sledovanie ani vývojový server.</p>
+<h2>Čo PuzAI nerobí</h2>
+<ul>
+<li>Žiadne účty. PuzAI nepožaduje používateľské meno, e-mail, telefónne číslo ani prihlasovacie meno akéhokoľvek druhu. Neexistuje žiadny účet na strane servera, pretože neexistuje žiadny server.</li>
+<li>Žiadna analytika. PuzAI nezahŕňa Firebase Analytics, Google Analytics, Mixpanel, Amplitude, Sentry, Crashlytics ani inú analytickú alebo telemetrickú súpravu SDK. Neexistujú žiadne sledovacie pixely, žiadne inštalačné pingy, žiadne počítadlá používania.</li>
+<li>Žiadna reklama. PuzAI nezobrazuje žiadne reklamy a odkazy na žiadne reklamné siete. Zostava Androidu explicitne odstraňuje povolenie com.google.android.gms.permission.AD_ID.</li>
+<li>Žiadna vlastná sieť PuzAI. Samotný PuzAI nemá žiadny server a nevytvára žiadne vlastné sieťové požiadavky. Zostava Androidu nedeklaruje žiadne povolenie na INTERNET, takže operačný systém zabraňuje vlastným sieťovým volaniam PuzAI bez ohľadu na kód. Zostava iOS nastavuje NSAllowsArbitraryLoads = false a NSAllowsLocalNetworking = false. Statické kontroly v scripts/privacy_audit.sh zlyhajú pri zostavovaní, ak sa odkazuje na akýkoľvek sieťový povrch API. Jedinou výnimkou je tok nákupov v aplikácii App Store / Google Play, ktorý úplne spravuje Apple a Google – nie PuzAI (pozri Nákupy nižšie).</li>
+<li>Žiadna synchronizácia s cloudom. PuzAI nepoužíva iCloud, Disk Google, Firebase Storage ani žiadny cloud tretej strany. Projekty a fotografie sú uložené v súkromnom karanténe aplikácie iba na tomto zariadení.</li>
+<li>Žiadne zdieľanie tretími stranami. PuzAI nezdieľa údaje so žiadnou treťou stranou, pretože PuzAI nemá žiadne údaje na zdieľanie – pozri vyššie.</li>
+</ul>
+<h2>Čo PuzAI ukladá na vašom zariadení</h2>
+<p>Nasledujúce údaje sú uložené v ukladacom priestore aplikácie PuzAI a sú viditeľné iba pre PuzAI na tomto zariadení:</p>
+<ul>
+<li>Záznamy projektu — názov projektu, odhad počtu kusov, dátum vytvorenia a zoznam názvov pripojených obrázkových súborov. Uložené ako súbory JSON v adresári Application Support / interného úložiska aplikácie.</li>
+<li>Importované fotografie – keď klepnete na „Vyfotiť“ alebo „Vybrať z knižnice“, PuzAI skopíruje vybrané bajty obrázka do svojho súkromného priečinka obrázkov. Fotografie sa nikdy neodovzdávajú.</li>
+<li>Triedenie relácií a záznamov denníka – skupiny diel, postup, malé odvodené miniatúry a voliteľné záznamy denníka riešenia sa ukladajú lokálne, takže môžete pokračovať. Tieto záznamy zostávajú v súkromnom úložisku aplikácie a odstránia sa spolu s projektom alebo pri odinštalovaní aplikácie.</li>
+</ul>
+<p>Odstránením projektu sa odstráni záznam JSON A rekurzívne sa odstránia všetky fotografie v adresári obrázkov daného projektu. Odinštalovaním aplikácie sa odstráni všetko, čo kedy PuzAI napísal.</p>
+<h2>Prístup k fotoaparátu a knižnici fotografií</h2>
+<p>PuzAI požaduje:</p>
+<ul>
+<li>Prístup k fotoaparátu – iba vtedy, keď si vyberiete akciu fotoaparátu na odfotografovanie dielikov skladačky alebo škatule. Výzvy systému iOS cez NSCameraUsageDescription ; Výzvy systému Android prostredníctvom toku povolení fotoaparátu počas spustenia. Rámy fotoaparátov sa spracúvajú v zariadení a nikdy sa neodovzdávajú. PuzAI nespúšťa fotoaparát na pozadí.</li>
+<li>Prístup ku knižnici fotografií – iba keď klepnete na „Vybrať z knižnice“. iOS používa PhotosPicker (pod kapotou PHPickerViewController), ktorý NEVYŽADUJE povolenie knižnice a vráti iba fotografiu, ktorú explicitne vyberiete. Android používa ActivityResultContracts.PickVisualMedia , ktorý má rovnaký rozsah jednej fotografie.</li>
+</ul>
+<h2>Inteligencia na zariadení (modely Apple Foundation)</h2>
+<p>PuzAI obsahuje implementáciu Apple Foundation Models pre krátke spresnenie tipov na zariadeniach na podporovaných zariadeniach so systémom iOS 26+. Súčasné používateľské rozhranie dopravy nevyvoláva túto voliteľnú implementáciu; používa deterministické lokálne rady. Ak je v budúcom vydaní povolená cesta k základným modelom, je navrhnutá tak, aby prijímala iba ohraničený text a číselný kontext, ako je označenie skupiny farieb, počet kusov a voliteľné označenie regiónu – nikdy nie bajty fotografie – a aby sa vrátilo k deterministickým radám, keď model na zariadení nie je k dispozícii.</p>
+<p>Aktuálne triedenie, zoskupovanie a spracovanie nápovedy pre región prebieha lokálne na zariadení.</p>
+<p>V systéme Android je ekvivalentná cesta LLM na zariadení (Gemini Nano cez AICore) momentálne vybudovaná, ale nie je zapojená. Pri odoslaní sa budú uplatňovať rovnaké pravidlá spracovania údajov: do modelu na zariadení sa odošle iba malý číselný/označený kontext; nikdy fotku.</p>
+<h2>Nákupy</h2>
+<p>PuzAI je zadarmo na stiahnutie a zahŕňa 3-dňovú skúšobnú verziu s plným prístupom. Spustenie tejto skúšobnej verzie prebieha lokálne na vašom zariadení a nekontaktuje Apple ani Google, nevytvorí predplatné ani vám nebude účtovať poplatky. Po skúšobnej verzii sa aplikácia natrvalo odomkne jedným jednorazovým nákupom za miestnu cenu zobrazenú v obchode. Neexistuje žiadne predplatné. Nákup, obnovenie, overenie účtenky, spracovanie vrátenia peňazí a lokalizované zobrazovanie ceny spravuje Apple App Store (iOS) alebo Google Play (Android) prostredníctvom ich vlastných systémov. PuzAI nikdy nevidí ani neprijíma vaše meno, platobnú kartu ani fakturačné údaje a pri nákupe nie sú nikdy zahrnuté žiadne puzzle, projekt alebo fotografické údaje. Vývojár dostáva iba anonymné, súhrnné údaje o predaji od spoločností Apple a Google – nikdy s vami nie sú spojené. Spracovanie transakcie spoločnosťami Apple a Google sa riadi ich vlastnými zásadami ochrany osobných údajov.</p>
+<h2>Úroveň Deti a rodinné zdieľanie</h2>
+<p>PuzAI sa nezameriava na deti mladšie ako 13 rokov a vedome nezhromažďuje žiadne údaje od nikoho akéhokoľvek veku. Aplikácia má v katalógu App Store vekové hodnotenie 4+, pretože neobsahuje žiadny nevhodný obsah; je vhodný pre mladších používateľov, ale je určený pre dospelých pracujúcich na skladačkách.</p>
+<h2>Zmeny v tejto politike</h2>
+<p>Ak PuzAI zmení správanie ovplyvňujúce súkromie (napríklad ak budúce vydanie pridá voliteľnú funkciu cloudového zálohovania), tento dokument bude aktualizovaný o dátum účinnosti. Kontroly vydania zahŕňajú statický audit ochrany osobných údajov, kontrolu závislosti a povolení a porovnanie s vyhláseniami o ochrane osobných údajov v obchode.</p>
+<h2>Ochranné známky</h2>
+<p>PuzAI je ochranná známka spoločnosti Rizk Corsight, LLC. Apple a App Store sú ochranné známky spoločnosti Apple Inc.; Google Play a Android sú ochranné známky spoločnosti Google LLC. Všetky ostatné názvy produktov a spoločností slúžia len na identifikáciu a zostávajú majetkom ich príslušných vlastníkov.</p>
+<h2>Podpora a kontakt</h2>
+<p>Pre podporu produktu, nákup alebo obnovenie pomoci, otázky týkajúce sa ochrany osobných údajov alebo otázky týkajúce sa vymazania údajov: Rizk Corsight — rizkcorsight@rizkcorsight.com</p>
+<p>Transparentnosť zdrojového kódu: Úložisko PuzAI obsahuje skript scripts/privacy_audit.sh, ktorý staticky overuje absenciu ciest sieťového kódu. Pracovný postup CI vykonáva túto kontrolu pri každom stlačení a PR – zostava, ktorá porušuje záruky ochrany osobných údajov, nemôže pristáť.</p>
+</article>
+<details lang="en" dir="ltr"><summary>English · PuzAI</summary>
+<p>PuzAI is a private, on-device jigsaw sorting assistant. It helps organize physical pieces into useful groups and suggests likely box regions; it does not solve the puzzle or identify an exact placement.</p>
+<p>Last updated: 2026-07-21 · Rizk Corsight · rizkcorsight@rizkcorsight.com</p>
+<h2>Store Listing Alignment</h2>
+<p>Checked June 30, 2026. This page was compared with the public App Store and Google Play listings. Where a store privacy or data-safety label was visible, it said the developer does not collect user data.</p>
+<p>Accurate app behavior: Puzzle photos, project data, sorting progress, and on-device recognition stay on the device. The 3-day full-access trial starts locally and does not contact the store. Apple App Store or Google Play is contacted only if you choose to buy, restore, or display the one-time unlock price. No remote inference, accounts, ads, analytics, tracking, or developer backend are used.</p>
+<h2>What PuzAI does not do</h2>
+<ul>
+<li>No accounts. PuzAI does not ask for a username, email, phone number, or login of any kind. There is no server-side account because there is no server.</li>
+<li>No analytics. PuzAI does not include Firebase Analytics, Google Analytics, Mixpanel, Amplitude, Sentry, Crashlytics, or any other analytics or telemetry SDK. There are no tracking pixels, no install pings, no usage counters.</li>
+<li>No advertising. PuzAI shows no ads and links to no ad networks. The Android build explicitly removes the com.google.android.gms.permission.AD_ID permission.</li>
+<li>No network of PuzAI’s own. PuzAI itself has no server and makes no network requests of its own. The Android build declares no INTERNET permission, so the OS prevents PuzAI’s own network calls regardless of code. The iOS build sets NSAllowsArbitraryLoads = false and NSAllowsLocalNetworking = false. Static checks in scripts/privacy_audit.sh fail the build if any networking API surface is referenced. The one exception is the App Store / Google Play in-app purchase flow, which is handled entirely by Apple and Google — not by PuzAI (see Purchases below).</li>
+<li>No cloud sync. PuzAI does not use iCloud, Google Drive, Firebase Storage, or any third-party cloud. Projects and photos live in the app’s private sandbox on this device only.</li>
+<li>No third-party sharing. PuzAI does not share data with any third party because PuzAI has no data to share — see above.</li>
+</ul>
+<h2>What PuzAI stores on your device</h2>
+<p>The following data lives in PuzAI’s sandboxed app storage and is visible only to PuzAI on this device:</p>
+<ul>
+<li>Project records — the project name, piece-count estimate, creation date, and a list of attached image file names. Stored as JSON files in the app’s Application Support / internal storage directory.</li>
+<li>Imported photos — when you tap “Take photo” or “Choose from Library,” PuzAI copies the selected image bytes into its private images folder. Photos are never uploaded.</li>
+<li>Sorting sessions and journal records — piece groups, progress, small derived thumbnails, and optional solve-journal records are saved locally so you can resume. These records remain in the app’s private storage and are removed with their project or when the app is uninstalled.</li>
+</ul>
+<p>Deleting a project removes the JSON record AND recursively removes every photo in that project’s images directory. Uninstalling the app removes everything PuzAI ever wrote.</p>
+<h2>Camera and photo library access</h2>
+<p>PuzAI requests:</p>
+<ul>
+<li>Camera access — only when you choose a camera action to photograph puzzle pieces or the puzzle box. iOS prompts via NSCameraUsageDescription ; Android prompts through the runtime camera-permission flow. Camera frames are processed on-device and are never uploaded. PuzAI does not run the camera in the background.</li>
+<li>Photo library access — only when you tap “Choose from Library.” iOS uses PhotosPicker (PHPickerViewController under the hood), which does NOT require library permission and returns only the photo you explicitly select. Android uses ActivityResultContracts.PickVisualMedia , which has the same single-photo scope.</li>
+</ul>
+<h2>On-device intelligence (Apple Foundation Models)</h2>
+<p>PuzAI includes an Apple Foundation Models implementation for short, on-device hint refinement on supported iOS 26+ devices. The current shipping UI does not invoke that optional implementation; it uses deterministic local hints. If the Foundation Models path is enabled in a future release, it is designed to receive only bounded text and numeric context such as a colour-family label, piece count, and optional region label — never photo bytes — and to fall back to deterministic hints when the on-device model is unavailable.</p>
+<p>Current sorting, grouping, and region-hint processing runs locally on the device.</p>
+<p>On Android, the equivalent on-device LLM path (Gemini Nano via AICore) is currently scaffolded but not wired. When it ships, the same data-handling rules will apply: only the small numeric/label context is sent to the on-device model; never the photo.</p>
+<h2>Purchases</h2>
+<p>PuzAI is free to download and includes a 3-day full-access trial. Starting that trial happens locally on your device and does not contact Apple or Google, create a subscription, or charge you. After the trial, a single one-time purchase at the store-displayed local price unlocks the app permanently. There is no subscription. Purchase, restore, receipt verification, refund handling, and localized price display are handled by Apple’s App Store (iOS) or Google Play (Android) through their own systems. PuzAI never sees or receives your name, payment card, or billing details, and no puzzle, project, or photo data is ever involved in a purchase. The developer receives only anonymous, aggregate sales figures from Apple and Google — never anything tied to you. Apple’s and Google’s handling of the transaction is governed by their own privacy policies.</p>
+<h2>Children and the Family Sharing tier</h2>
+<p>PuzAI does not target children under 13 and does not knowingly collect any data from anyone of any age. The app is age-rated 4+ in the App Store catalog because it contains no objectionable content; it is suitable for younger users but is designed for adults working on jigsaw puzzles.</p>
+<h2>Changes to this policy</h2>
+<p>If PuzAI changes a privacy-affecting behaviour (for example, if a future release adds an opt-in cloud-backup feature), this document will be updated with its effective date. Release checks include a static privacy audit, dependency and permission review, and a comparison against the store privacy declarations.</p>
+<h2>Trademarks</h2>
+<p>PuzAI is a trademark of Rizk Corsight, LLC. Apple and App Store are trademarks of Apple Inc.; Google Play and Android are trademarks of Google LLC. All other product and company names are used for identification only and remain the property of their respective owners.</p>
+<h2>Support and contact</h2>
+<p>For product support, purchase or restore help, privacy questions, or data-deletion questions: Rizk Corsight — rizkcorsight@rizkcorsight.com</p>
+<p>Source code transparency: PuzAI’s repository contains a scripts/privacy_audit.sh script that statically verifies the absence of network code paths. The CI workflow runs this check on every push and PR — a build that breaks the privacy guarantees cannot land.</p>
+<a href="https://rizkcorsight.github.io/puzai-policy/">Original privacy policy</a></details></main>
+<footer>Podpora · <a dir="ltr" href="mailto:rizkcorsight@rizkcorsight.com">rizkcorsight@rizkcorsight.com</a></footer></body></html>
